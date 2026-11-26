@@ -1,4 +1,5 @@
 import Form from '../ui/Form'
+import ValutationForm from '../ui/ValutationForm'
 
 export default function Body() {
     return (
@@ -8,6 +9,7 @@ export default function Body() {
                 errorMessage='Thanks for compiling our Newsletter!' />
             <Form use='Promotional code' type='text' message='The code is valid, the discount is 15%'
                 expectedCode='H23dxo9Pld6S33rWx' errorMessage='The code is invalid!' />
+            <ValutationForm />
         </>
     )
 }
