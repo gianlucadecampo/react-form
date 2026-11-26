@@ -1,6 +1,7 @@
 import Form from '../ui/Form'
 import ValutationForm from '../ui/ValutationForm'
 import PreventiveForm from '../ui/PreventiveForm'
+import RestaurantBookingForm from '../ui/RestaurantBookingForm'
 
 export default function Body() {
     return (
@@ -12,6 +13,7 @@ export default function Body() {
                 expectedCode='H23dxo9Pld6S33rWx' errorMessage='The code is invalid!' />
             <ValutationForm />
             <PreventiveForm />
+            <RestaurantBookingForm />
         </>
     )
 }
