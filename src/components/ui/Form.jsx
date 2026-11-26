@@ -2,7 +2,7 @@ import { useState } from "react"
 //var di stato che cambia al submit per visualizzare o no il form e far comparire il ringraziamento
 export default function Form({ use, type, message, expectedCode, errorMessage }) {
     const [visual, setVisual] = useState(true) //vedi o nascondi il form
-    const [code, setCode] = useState(!expectedCode) //corrispondenza codici
+    const [code, setCode] = useState(!expectedCode) //corrispondenza codici (!stringa esistente = false ; !undefined = true)
     return (
         <>
             <div className="m-10">
