@@ -1,12 +1,7 @@
+import Form from '../ui/Form'
+
 export default function Body() {
     return (
-        <>
-            <div>
-                <form action="">
-                    <label htmlFor="nwslet">Newsletter</label>
-                    <input type="text" id="nwslet" placeholder="type your email..." />
-                </form>
-            </div>
-        </>
+        <Form use={'Newsletter'} /> //form con props
     )
 }

@@ -1,5 +1,5 @@
 export default function Footer() {
     return (
-        <div>Footer</div>
+        <div className="underline text-center mt-15">This is the FOOTER</div>
     )
 }

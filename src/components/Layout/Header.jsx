@@ -1,5 +1,5 @@
 export default function Header() {
     return (
-        <div>This is the HEADER</div>
+        <div className="underline text-center mb-15">This is the HEADER</div>
     )
 }
