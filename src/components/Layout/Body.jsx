@@ -2,6 +2,12 @@ import Form from '../ui/Form'
 
 export default function Body() {
     return (
-        <Form use={'Newsletter'} /> //form con props
+        //form con props
+        <>
+            <Form use='Newsletter' type='email' message='Thanks for compiling our Newsletter!'
+                errorMessage='Thanks for compiling our Newsletter!' />
+            <Form use='Promotional code' type='text' message='The code is valid, the discount is 15%'
+                expectedCode='H23dxo9Pld6S33rWx' errorMessage='The code is invalid!' />
+        </>
     )
 }
