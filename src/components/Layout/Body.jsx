@@ -2,6 +2,7 @@ import Form from '../ui/Form'
 import ValutationForm from '../ui/ValutationForm'
 import PreventiveForm from '../ui/PreventiveForm'
 import RestaurantBookingForm from '../ui/RestaurantBookingForm'
+import ContactForm from '../ui/ContactsForm'
 
 export default function Body() {
     return (
@@ -14,6 +15,7 @@ export default function Body() {
             <ValutationForm />
             <PreventiveForm />
             <RestaurantBookingForm />
+            <ContactForm />
         </>
     )
 }
