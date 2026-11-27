@@ -30,7 +30,7 @@ export default function ContactsForm() {
                     (e) => { setContactName(e.target.value) }
                 } />
                 <label htmlFor="number">New contact number</label>
-                <input type="text" id="number" value={contactNumber} placeholder="Enter the phone number" className="border p-1" onChange={
+                <input type="text" id="number" value={contactNumber} placeholder="Enter the phone number..." className="border p-1" onChange={
                     (e) => { setContactNumber(e.target.value) }
                 } />
                 <button type="submit" className="border-2 border-cyan-600 px-2 uppercase">Add</button>
@@ -39,7 +39,7 @@ export default function ContactsForm() {
                 {contacts.map((contact) => (
                     <li key={contact.id} className="flex gap-3 items-center">
                         <span>{contact.name}: {contact.number}</span>
-                        <button className="border-2 border-red-500 px-2" onClick={() => removeContact(contact.id)}>Rimuovi</button>
+                        <button className="border-b-2 border-red-500 px-2" onClick={() => removeContact(contact.id)}>Rimuovi</button>
                     </li>
                 ))}
             </ul>
